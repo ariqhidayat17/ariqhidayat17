@@ -1,16 +1,15 @@
-## Hi there 👋
+### Hello, I'm Ariq Hidayat! 👋
 
-<!--
-**ariqhidayat17/ariqhidayat17** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I'm an Informatics student at Universitas Gunadarma with a strong passion for Full-Stack Web Development and Mobile Services. I love building things that solve real-world problems.
 
-Here are some ideas to get you started:
+**Tech Stack:**
+* 💻 **Frontend:** React.js, TypeScript, Flutter, CSS
+* ⚙️ **Backend:** PHP, SQLite, Firebase, REST API
+* 🛠 **Tools:** Git, GitHub
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+**Currently working on:**
+* Improving my skills in Micro Frontend architectures and AI integration.
+
+📫 **How to reach me:**
+* [LinkedIn](https://www.linkedin.com/in/ariq-hidayat/)
+* Portfolio: [ariq-hidayat-porto.web.app](https://ariq-hidayat-porto.web.app/)
